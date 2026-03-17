@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI공학개론 | 팀 소개</title>
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <style>
+        :root {
+            --primary-color: #4f46e5;
+            --primary-gradient: linear-gradient(135deg, #4f46e5 0%, #06b6d4 100%);
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Pretendard", sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        .hero {
+            background: var(--primary-gradient);
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-image: linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 10px;
+            position: relative;
+            text-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .hero p {
+            position: relative;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: -30px auto 100px;
+            padding: 0 24px;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .member-card {
+            background: var(--card-bg);
+            border-radius: 30px;
+            padding: 50px 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+            border: 2px solid transparent;
+        }
+
+        .member-card:hover {
+            transform: translateY(-15px);
+            border-color: var(--primary-color);
+            box-shadow: 0 20px 40px rgba(79, 70, 229, 0.15);
+        }
+
+        .profile-container {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 30px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .character-svg {
+            width: 100%;
+            height: 100%;
+            filter: drop-shadow(0 5px 15px rgba(0,0,0,0.1));
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(-8deg); }
+            50% { transform: rotate(8deg); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        @keyframes spin-slow {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .anim-bounce { animation: bounce 2s ease-in-out infinite; }
+        .anim-wiggle { animation: wiggle 1.5s ease-in-out infinite; }
+        .anim-pulse { animation: pulse 2.5s ease-in-out infinite; }
+        .anim-spin { animation: spin-slow 8s linear infinite; }
+
+        .member-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 8px;
+            font-weight: 800;
+        }
+
+        .role {
+            font-size: 0.85rem;
+            color: white;
+            font-weight: 700;
+            background: var(--primary-color);
+            padding: 4px 15px;
+            border-radius: 50px;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .desc {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            word-break: keep-all;
+        }
+
+        footer {
+            text-align: center;
+            padding: 80px;
+            background: #1e293b;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 640px) {
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>AI공학개론</h1>
+        <p>인공지능의 미래를 설계하는 우리 팀원들을 소개합니다.</p>
+    </section>
+
+    <div class="container">
+        <div class="team-grid">
+            <div class="member-card">
+                <div class="profile-container anim-bounce">
+                    <svg class="character-svg" viewBox="0 0 100 100">
+                        <circle cx="50" cy="55" r="35" fill="#8d6e63" />
+                        <circle cx="30" cy="30" r="12" fill="#8d6e63" />
+                        <circle cx="70" cy="30" r="12" fill="#8d6e63" />
+                        <circle cx="50" cy="55" r="25" fill="#a1887f" />
+                        <circle cx="42" cy="45" r="3" fill="#333" />
+                        <circle cx="58" cy="45" r="3" fill="#333" />
+                        <ellipse cx="50" cy="52" rx="6" ry="4" fill="#333" />
+                    </svg>
+                </div>
+                <h3>정윤채</h3>
+                <span class="role">Project Manager</span>
+                <p class="desc">팀의 중심을 잡아주는 든든한 리더로서 전체적인 방향을 조율합니다.</p>
+            </div>
+
+            <div class="member-card">
+                <div class="profile-container anim-wiggle">
+                    <svg class="character-svg" viewBox="0 0 100 100">
+                        <ellipse cx="50" cy="65" rx="30" ry="25" fill="#fab1a0" />
+                        <ellipse cx="40" cy="30" rx="10" ry="25" fill="#fab1a0" />
+                        <ellipse cx="60" cy="30" rx="10" ry="25" fill="#fab1a0" />
+                        <circle cx="43" cy="60" r="3" fill="#333" />
+                        <circle cx="57" cy="60" r="3" fill="#333" />
+                        <path d="M47 70 Q50 73 53 70" stroke="#333" fill="none" stroke-width="2" />
+                    </svg>
+                </div>
+                <h3>김시영</h3>
+                <span class="role">UI/UX Designer</span>
+                <p class="desc">창의적인 시각으로 사용자에게 즐거움을 주는 디자인을 완성합니다.</p>
+            </div>
+
+            <div class="member-card">
+                <div class="profile-container anim-pulse">
+                    <svg class="character-svg" viewBox="0 0 100 100">
+                        <path d="M20 70 L50 20 L80 70 Z" fill="#e67e22" />
+                        <path d="M20 70 Q50 90 80 70" fill="#e67e22" />
+                        <path d="M20 30 L35 50 L15 55 Z" fill="#e67e22" />
+                        <path d="M80 30 L65 50 L85 55 Z" fill="#e67e22" />
+                        <circle cx="40" cy="55" r="3" fill="#333" />
+                        <circle cx="60" cy="55" r="3" fill="#333" />
+                        <circle cx="50" cy="72" r="4" fill="#333" />
+                    </svg>
+                </div>
+                <h3>권세준</h3>
+                <span class="role">Lead Developer</span>
+                <p class="desc">정교한 논리와 영리한 해결책으로 복잡한 문제를 풀어내는 기술 리더입니다.</p>
+            </div>
+
+            <div class="member-card">
+                <div class="profile-container anim-spin">
+                    <svg class="character-svg" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="35" fill="#ffeaa7" />
+                        <path d="M20 30 L40 40 L25 55 Z" fill="#ffeaa7" />
+                        <path d="M80 30 L60 40 L75 55 Z" fill="#ffeaa7" />
+                        <circle cx="40" cy="45" r="3" fill="#333" />
+                        <circle cx="60" cy="45" r="3" fill="#333" />
+                        <path d="M40 60 Q50 70 60 60" stroke="#333" fill="none" stroke-width="2" />
+                        <line x1="15" y1="50" x2="35" y2="55" stroke="#333" stroke-width="1" />
+                        <line x1="85" y1="50" x2="65" y2="55" stroke="#333" stroke-width="1" />
+                    </svg>
+                </div>
+                <h3>김가영</h3>
+                <span class="role">Marketing</span>
+                <p class="desc">매력적인 스토리텔링으로 사람들의 마음을 움직이는 전략가입니다.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 AI공학개론 프로젝트 팀. All rights reserved.</p>
+        <p style="font-size: 0.7rem; margin-top: 10px; opacity: 0.6;">데이터와 알고리즘으로 세상을 혁신합니다.</p>
+    </footer>
+
+</body>
+</html>
